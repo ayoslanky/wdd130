@@ -7,11 +7,11 @@
 :root {
     --primary-color: #8370c8;   /* purple (headings) */
 
-    --secondary-color: #f4a261; /* warm sand */
+    /* --secondary-color: #f4a261; warm sand */
 
     --accent1-color: #264653;   /* dark slate blue (text, nav) */
 
-    --accent2-color: #e9c46a;   /* light golden yellow */
+    /* --accent2-color: #e9c46a;   light golden yellow */
 
     --header-bg: #d9cdf6;       /* light lavender (header and footer) */
 
@@ -122,6 +122,7 @@ nav, p, section, article {
     text-align: center;
     background-color: rgb(255 255 255 / 0.9);
     color: var(--accent1-color);
+    position: absolute;
 }
 
 .company-mission {
