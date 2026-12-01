@@ -1,0 +1,283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #8370c8;   /* purple (headings) */
+
+    --secondary-color: #f4a261; /* warm sand */
+
+    --accent1-color: #264653;   /* dark slate blue (text, nav) */
+
+    --accent2-color: #e9c46a;   /* light golden yellow */
+
+    --header-bg: #d9cdf6;       /* light lavender (header and footer) */
+
+    --panel-bg: #f4f4f4;        /* light grey (History and Adventures panels) */
+
+    --heading-font: "Times New Roman", "Georgia", serif;
+
+    --body-font: Arial, Helvetica, sans-serif;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--accent1-color);
+    background-color: #fff;
+}
+
+/* ---------- Layout wrapper ---------- */
+
+header, main, footer {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+/* ---------- Header: CSS Grid places logo and nav side by side ---------- */
+
+header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 16px;
+    background-color: var(--header-bg);
+    color: var(--accent1-color);
+}
+
+header img {
+    display: block;
+    width: 120px;
+    height: auto;
+}
+
+/* ---------- Navigation: CSS Flexbox lays out the boxed links in a row ---------- */
+
+header nav {
+    display: flex;
+    justify-self: end;   /* sized to its links, sitting at the right of the header */
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    border: 1px solid var(--accent1-color);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+header nav a {
+    display: block;
+    padding: 10px 20px;
+    color: var(--accent1-color);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+header nav a + a {
+    border-left: 1px solid var(--accent1-color);
+}
+
+header nav a:hover,
+header nav a:focus-visible {
+    background-color: var(--header-bg);
+    text-decoration: underline;
+}
+
+/* ---------- Typography ---------- */
+
+h1, h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+}
+
+section h2 {
+    text-align: center;
+}
+
+nav, p, section, article {
+    margin: 16px;
+    padding: 8px;
+}
+
+/* ---------- Hero: photo background, title band, white text box ---------- */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    padding: 24px 16px 32px;
+}
+
+.hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.hero h1 {
+    margin: 0 auto;
+    padding: 16px;
+    text-align: center;
+    background-color: rgb(255 255 255 / 0.9);
+    color: var(--accent1-color);
+}
+
+.company-mission {
+    margin: 24px 0 0;
+    padding: 16px;
+    background-color: #fff;
+    border: 1px solid var(--accent1-color);
+}
+
+.company-mission p {
+    margin: 0;
+    padding: 0;
+}
+
+.hero article img {
+    float: right;
+    width: 125px;
+    margin: 0 0 8px 16px;
+}
+
+/* ---------- History: text | image | text in three columns ---------- */
+
+main > section {
+    margin: 0;
+    padding: 24px 16px;
+}
+
+.history {
+    background-color: var(--panel-bg);
+    border: 1px solid #cfcfcf;
+}
+
+.history-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.history-grid p {
+    margin: 0;
+    padding: 0;
+}
+
+.history-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ---------- Adventures: five square figures spanning the section ---------- */
+
+.adventures {
+    background-color: var(--panel-bg);
+    border: 1px solid #cfcfcf;
+    border-top: none;
+}
+
+.adventure-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.adventure-gallery figure {
+    margin: 0;
+}
+
+.adventure-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.adventure-gallery figcaption {
+    margin-top: 8px;
+    font-size: 0.95rem;
+    text-align: center;
+    color: var(--accent1-color);
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 16px;
+    padding: 16px;
+    background-color: var(--header-bg);
+    color: var(--accent1-color);
+}
+
+footer p {
+    flex: 1 1 auto;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.socialmedia {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 0 auto; /* stays right-aligned even when the footer wraps */
+    padding: 0;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+.socialmedia img {
+    display: block;
+    width: 50px;
+    height: 50px;
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 640px) {
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    header nav {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        justify-self: stretch;
+        width: 100%;
+    }
+
+    header nav a {
+        text-align: center;
+    }
+
+    /* 2 x 2 grid: remove the left border on column 1 and add a top border to row 2 */
+    header nav a:nth-child(odd) {
+        border-left: none;
+    }
+
+    header nav a:nth-child(n + 3) {
+        border-top: 1px solid var(--accent1-color);
+    }
+
+    .history-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adventure-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
