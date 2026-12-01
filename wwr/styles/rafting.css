@@ -28,14 +28,14 @@ body {
     background-color: #fff;
 }
 
-/* ---------- Layout wrapper ---------- */
+
 
 header, main, footer {
     max-width: 840px;
     margin: 0 auto;
 }
 
-/* ---------- Header: CSS Grid places logo and nav side by side ---------- */
+
 
 header {
     display: grid;
@@ -53,11 +53,10 @@ header img {
     height: auto;
 }
 
-/* ---------- Navigation: CSS Flexbox lays out the boxed links in a row ---------- */
 
 header nav {
     display: flex;
-    justify-self: end;   /* sized to its links, sitting at the right of the header */
+    justify-self: end; 
     margin: 0;
     padding: 0;
     background-color: #fff;
@@ -100,7 +99,7 @@ nav, p, section, article {
     padding: 8px;
 }
 
-/* ---------- Hero: photo background, title band, white text box ---------- */
+
 
 .hero {
     position: relative;
@@ -143,7 +142,7 @@ nav, p, section, article {
     margin: 0 0 8px 16px;
 }
 
-/* ---------- History: text | image | text in three columns ---------- */
+
 
 main > section {
     margin: 0;
@@ -174,7 +173,6 @@ main > section {
     height: auto;
 }
 
-/* ---------- Adventures: five square figures spanning the section ---------- */
 
 .adventures {
     background-color: var(--panel-bg);
@@ -207,7 +205,7 @@ main > section {
     color: var(--accent1-color);
 }
 
-/* ---------- Footer ---------- */
+
 
 footer {
     display: flex;
@@ -231,7 +229,7 @@ footer p {
     justify-content: flex-end;
     align-items: center;
     gap: 12px;
-    margin: 0 0 0 auto; /* stays right-aligned even when the footer wraps */
+    margin: 0 0 0 auto; 
     padding: 0;
 }
 
@@ -245,7 +243,6 @@ footer p {
     height: 50px;
 }
 
-/* ---------- Small screens ---------- */
 
 @media (max-width: 640px) {
     header {
@@ -264,7 +261,7 @@ footer p {
         text-align: center;
     }
 
-    /* 2 x 2 grid: remove the left border on column 1 and add a top border to row 2 */
+    
     header nav a:nth-child(odd) {
         border-left: none;
     }
