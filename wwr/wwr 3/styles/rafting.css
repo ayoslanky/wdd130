@@ -7,11 +7,7 @@
 :root {
     --primary-color: #8370c8;   /* purple (headings) */
 
-    /* --secondary-color: #f4a261; warm sand */
-
     --accent1-color: #264653;   /* dark slate blue (text, nav) */
-
-    /* --accent2-color: #e9c46a;   light golden yellow */
 
     --header-bg: #d9cdf6;       /* light lavender (header and footer) */
 
@@ -104,6 +100,7 @@ nav, p, section, article {
 .hero {
     position: relative;
     isolation: isolate;
+    min-height: 300px;
     padding: 24px 16px 32px;
 }
 
@@ -117,16 +114,29 @@ nav, p, section, article {
 }
 
 .hero h1 {
-    margin: 0 auto;
+    position: absolute;
+    top: 24px;
+    left: 16px;
+    right: 16px;
+    margin: 0;
     padding: 16px;
+    font-size: 2.5rem;
+    line-height: 1.2;
     text-align: center;
     background-color: rgb(255 255 255 / 0.9);
     color: var(--accent1-color);
+}
+
+.hero article {
     position: absolute;
+    top: 128px;
+    left: 16px;
+    right: 16px;
+    margin: 0;
 }
 
 .company-mission {
-    margin: 24px 0 0;
+    margin: 0;
     padding: 16px;
     background-color: #fff;
     border: 1px solid var(--accent1-color);
@@ -269,6 +279,18 @@ footer p {
 
     header nav a:nth-child(n + 3) {
         border-top: 1px solid var(--accent1-color);
+    }
+
+    .hero {
+        min-height: 420px;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero article {
+        top: 104px;
     }
 
     .history-grid {
