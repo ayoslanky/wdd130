@@ -254,7 +254,167 @@ footer p {
     height: 50px;
 }
 
+.company-info{
+    text-align: center;
+}
 
+.company-info {
+    text-align: center;
+    margin: 20px 0 30px;
+    line-height: 1.5;
+}
+
+.company-info h3 {
+    font-size: 1.8rem;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.company-info div {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+/* Map and Form Two-Column Container */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+    margin-bottom: 30px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 360px;
+    border: 1px solid #ccc;
+    display: block;
+}
+
+/* Form Layout & Alignment */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Side-by-side label and input for Name & Email */
+.form-group:nth-child(1),
+.form-group:nth-child(2) {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    align-items: center;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #666;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+}
+
+/* Message Purpose Fieldset (Label on left, radio options stacked on right) */
+fieldset.form-group {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    row-gap: 10px;
+}
+
+fieldset.form-group legend {
+    float: left;
+    width: 100px;
+    padding: 0;
+    line-height: 1.3;
+    grid-row: 1 / span 3;
+    align-self: center;
+}
+
+fieldset.form-group > div {
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Message Textarea (Label stacked above) */
+.form-group:nth-child(4) {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Newsletter Checkbox */
+.form-group:nth-child(5) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: #e6e6e6;
+    border: 1px solid #666;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #d8d8d8;
+}
+
+/* Team Section ("We Are Here to Serve You") */
+.team {
+    background-color: #f4f4f4;
+    border: 1px solid #333;
+    padding: 20px 30px 25px;
+    margin-bottom: 30px;
+}
+
+.team-header h4 {
+    text-align: center;
+    font-size: 1.4rem;
+    margin: 0 0 20px;
+    font-weight: bold;
+}
+
+.team-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.team-content figure {
+    margin: 0;
+    text-align: center;
+}
+
+.team-content img {
+    width: 130px;
+    height: 110px;
+    object-fit: cover;
+    background-color: #e0e0e0;
+    display: block;
+    margin: 0 auto 8px;
+}
+
+.team-content .caption {
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+}
 @media (max-width: 640px) {
     header {
         grid-template-columns: 1fr;
@@ -301,3 +461,4 @@ footer p {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
